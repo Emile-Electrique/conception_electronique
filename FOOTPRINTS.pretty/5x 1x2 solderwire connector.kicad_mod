@@ -1,0 +1,93 @@
+(footprint "5x 1x2 solderwire connector"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "J"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2ef8155e-a7a4-45ce-a817-fbe9e5c954b9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "5x 1x2 solderwire connector"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "08307cd5-d7e2-47fa-8721-30380077e65d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4cbadafa-479c-4d9f-a702-31e504ff6b74")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "491b89cb-df82-4eb3-a6f0-4bea42b5af10")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd roundrect
+		(at -4 0)
+		(size 1 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "9f0256c3-d007-4db9-ad1b-480e3532d940")
+	)
+	(pad "2" smd roundrect
+		(at -2 0)
+		(size 1 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "0b83634d-f8d9-4c57-8385-4a480c18a9fe")
+	)
+	(pad "3" smd roundrect
+		(at 0 0)
+		(size 1 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "d11acf59-4e79-40b1-bc8d-f6c2d06f04a4")
+	)
+	(pad "4" smd roundrect
+		(at 2 0)
+		(size 1 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "a6bb70b2-bc14-4904-915b-6468575fc7b2")
+	)
+	(pad "5" smd roundrect
+		(at 4 0)
+		(size 1 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "185bae34-e1b9-4ca6-9667-19e23e5183bb")
+	)
+	(embedded_fonts no)
+)
